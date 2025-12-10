@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/pokedex.css">
+    <link rel="stylesheet" href="assets/css/pokedex-details.css">
+</head>
+<body>
+
+    <section class="content">
+        <div id="pokemon-header">
+            <div class="navigation">
+                <a href="/"><span class="mdi mdi-keyboard-backspace"></span></a>
+                <span class="mdi mdi-heart-outline"></span>
+            </div>
+
+            <div id="detail">
+                <div>
+                    <span class="name"></span>
+
+                    <div class="types">
+                    </div>
+                </div>
+
+                <div class="number"></div>
+                
+            </div>
+
+            <div id="pokemon-img">
+                <img >
+            </div>
+        </div>
+
+        <div id="stats">
+            <div id="tabs">
+                <span id="tab-about" class="tab active">About</span>
+                <span id="tab-base-stats" class="tab">Base Stats</span>
+            </div>
+
+            <ul id="about">                
+            </ul>
+
+            <ul id="base-stats" class="hidden">
+            </ul>
+        </div>
+    </section>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+    </script>
+    <script src="assets/js/Stat.js"></script>
+    <script src="assets/js/Pokemon.js"></script>
+    <script src="assets/js/poke-api.js"></script>
+    <script src="assets/js/details.js"></script>
+</body>
+</html>

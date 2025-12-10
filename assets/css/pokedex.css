@@ -9,10 +9,14 @@
 .pokemon {
     background-color: #49d0b0;
     border-radius: 1rem;
-    display: flex;
-    flex-direction: column;
     margin: 0.5rem;
     padding: 1rem;
+}
+
+.pokemon a {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
 }
 
 .pokemon .number {

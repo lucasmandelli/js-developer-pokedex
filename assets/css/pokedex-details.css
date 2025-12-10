@@ -1,0 +1,138 @@
+.content {
+    position: relative;
+}
+
+#pokemon-header {
+    border-radius: 1.5rem 1.5rem 0 0;
+    padding: 2rem 1rem 0;
+}
+
+#pokemon-header .navigation {
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+
+#pokemon-header .navigation a {
+    color: #fff;
+}
+
+#detail {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+#detail .name {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+    text-transform: capitalize;
+}
+#detail .number {
+    color: #fff;
+}
+#detail .types {
+    margin-top: 0.5rem;
+}
+#detail .types span {
+    border-radius: 1rem;
+    color: #fff;
+    filter: brightness(1.1);
+    font-size: 0.825rem;
+    margin: 0.25rem 0;
+    padding: 0.25rem 0.5rem;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+#pokemon-header #pokemon-img {
+    margin: 0 auto;
+    max-width: 100%;
+    text-align: center;
+}
+
+#pokemon-img img {
+    max-width: 200px;
+    position: relative;
+    z-index: 100;
+}
+
+#stats {
+    background-color: #fff;
+    border-radius: 1.5rem 1.5rem 0 0;
+    padding: 3rem 1rem;
+    position: relative;
+    top: -2.5rem;
+    z-index: 10;
+}
+
+#stats #tabs {
+    display: flex;
+    justify-content: space-around;
+}
+
+#stats #tabs span {
+    cursor: pointer;
+    padding-bottom: 1rem;
+}
+
+#stats #tabs span:hover,
+#stats #tabs span.active {
+    border-bottom: 2px solid #5500ff;
+}
+
+#stats #tabs span:focus {
+    border: 0 none;
+}
+
+.hidden {
+    display: none;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    display: flex;
+    margin-bottom: 1rem;
+}
+
+ul li span.muted {
+    color: #a1a1a1;
+    margin-right: 1rem;
+    text-transform: capitalize;
+    width: 5rem;
+}
+
+.stat-row {
+    display: grid;
+    grid-template-columns: 6rem 3rem 1fr;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.stat-bar {
+    position: relative;
+    height: 4px;
+    background: #f0f0f0;   /* fundo cinza da barra */ /* [web:24] */
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.stat-fill {
+    height: 100%;
+    border-radius: inherit;
+}
+
+/* cores diferentes */
+.stat-fill--red {
+    background: #f46666;
+}
+
+.stat-fill--green {
+    background: #43c67a;
+}
